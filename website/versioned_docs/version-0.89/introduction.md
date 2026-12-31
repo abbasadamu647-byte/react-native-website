@@ -40,7 +40,7 @@ const YourApp = () => {
         justifyContent: 'center',
         alignItems: 'center',
       }}>
-      <Text>Try editing me! 🎉</Text>
+      <Text>Hello, World! 🎉</Text>
     </View>
   );
 };
